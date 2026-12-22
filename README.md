@@ -9,7 +9,7 @@ Official global releases for **YinLai** (Windows 10/11 64-bit).
 ## Latest Release: v1.5.0
 | File | Size | SHA-256 |
 | --- | --- | --- |
-| `YinLai_v1.5.0_Win64.zip` | 54,132,994 B (51.6 MB) | `9efe342fd94a9bd508c59ff52e68923bd5511ca6503b92b330b060d29a4ca973` |
+| `YinLai_v1.5.0_Win64.zip` | 54,132,567 B (51.6 MB) | `257d10f6c37863993602d065c841ee3da856b9fb240c19a81b78ea9762aeb6e9` |
 
 ### Quick Install
 1. Download `YinLai_v1.5.0_Win64.zip` from [Releases](https://github.com/HoanAi-998/yinlai-releases/releases/latest) and unzip.
